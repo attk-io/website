@@ -37,7 +37,7 @@
   /* Nine steps anchored at body = 17px (1.0625rem). Each token carries
    * its own line-height; the five heading steps also carry letter-spacing,
    * so section components set only weight and color. Heading steps are
-   * fluid (clamp); text steps are fixed. Documented on /specimen. */
+   * fluid (clamp); text steps are fixed. */
   --text-display: clamp(3.5rem, 5vw + 1.25rem, 5.9375rem);
   --text-display--line-height: 1;
   --text-display--letter-spacing: -0.03em;

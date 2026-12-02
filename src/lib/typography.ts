@@ -9,7 +9,7 @@
 // tokens in src/styles/global.css — `text-title`, `text-heading`,
 // `text-large`, `text-body`, etc. Each token carries its own size,
 // line-height, and (for headings) letter-spacing, so the classes below set
-// only weight and color. The full scale is documented on /specimen.
+// only weight and color. The homepage styles are shown on /brand.
 
 import type { ClassMap } from './markdown';
 
