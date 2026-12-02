@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: 2026-10-14
+Last updated: 2026-12-02
 
 ## 1. Agreement to Terms
 
@@ -16,7 +16,7 @@ The text, design, logos, and images on this site are owned by or licensed to ATT
 
 ## 4. Third-Party Links
 
-The site links to services we don't control, such as the Google Calendar booking page. We aren't responsible for their content, availability, or privacy practices.
+The site links to services we don't control, such as the Cal.com booking page. We aren't responsible for their content, availability, or privacy practices.
 
 ## 5. No Warranty
 

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 2026-10-14
+Last updated: 2026-12-02
 
 ## 1. About This Policy
 
@@ -10,7 +10,7 @@ This Privacy Policy explains what information is collected when you visit attk.i
 
 **When you visit the site**, the service that hosts it receives standard technical information, such as your IP address and browser type, in order to load the page for you (see Section 5). We also count visits using analytics that don't use cookies (see Section 4).
 
-**When you book a call or email us**, we receive the information you choose to share. The "Book a short introduction call" link takes you to a booking page hosted by Google Calendar, where you provide your name, email address, and any other details you include. If you email us, we receive your email address and the contents of your message.
+**When you book a call or email us**, we receive the information you choose to share. The booking links take you to Cal.com, where you provide your name, email address, and any other details you include. If you email us, we receive your email address and the contents of your message.
 
 You don't have to give us any personal information to use the site. If you'd like to book a call, we need your name and email address to schedule it.
 
@@ -40,7 +40,7 @@ We see this information only as aggregate reports, such as total page views and 
 
 If you'd rather not be counted, you can block static.cloudflareinsights.com with a content blocker (most ad blockers already do). The site will continue to work normally if you do.
 
-The booking page for introduction calls is run by Google, so Google's own privacy and cookie practices apply once you follow that link.
+Cal.com hosts the booking page for introduction calls. Its privacy and cookie practices apply when you visit that page.
 
 ## 5. Service Providers
 
@@ -48,10 +48,10 @@ The site relies on the following services:
 
 - **Firebase Hosting**, provided by Google, serves the website
 - **Cloudflare Web Analytics**, provided by Cloudflare, measures site usage, as described in Section 4
-- **Google Calendar**, provided by Google, hosts the booking page for introduction calls
+- **Cal.com** hosts the booking page for introduction calls
 - **Fastmail** handles our email
 
-Each of these services processes information under its own privacy policy: [Google](https://policies.google.com/privacy), [Cloudflare](https://www.cloudflare.com/privacypolicy/), and [Fastmail](https://www.fastmail.com/policies/privacy/).
+Each service has its own privacy policy. [Google](https://policies.google.com/privacy), [Cloudflare](https://www.cloudflare.com/privacypolicy/), [Cal.com](https://cal.com/privacy), and [Fastmail](https://www.fastmail.com/policies/privacy/).
 
 ## 6. International Transfers
 
