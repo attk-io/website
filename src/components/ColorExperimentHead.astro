@@ -39,7 +39,7 @@ import {
     resolveColorSelection,
     applyColorSelection,
   } from '../lib/color-experiment';
-  // A homepage open in another tab follows changes made in the specimen.
+  // Sync homepage color selections across tabs.
   window.addEventListener('storage', (event) => {
     if (document.documentElement.dataset.colorSwitcher !== 'enabled') return;
     if (event.key !== COLOR_STORAGE_KEY || !event.newValue) return;

@@ -1,4 +1,4 @@
-// Shared inputs for the specimen and homepage color experiment.
+// Palette and color ramps for the homepage color experiment.
 export const READING_INK = '#191613';
 export const PALETTES = {
   brick: {
